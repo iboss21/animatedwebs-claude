@@ -12,7 +12,7 @@
     {
       "name": "animatedwebs",
       "source": "./plugins/animatedwebs",
-      "description": "Build cinematic, animated websites from Claude Code: 1,700+ AnimatedWebs templates with live demos, cinematic video backgrounds, live WebGL gradients, animated UI components, design systems and Design Studio, through a 15-tool MCP server.",
+      "description": "Build cinematic, animated websites from Claude Code: 1,700+ AnimatedWebs templates with live demos, cinematic video backgrounds, live WebGL gradients, animated UI components, design systems and Design, through a 15-tool MCP server.",
       "version": "1.5.1",
       "homepage": "https://animatedwebs.com",
       "category": "design",

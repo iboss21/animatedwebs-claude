@@ -39,7 +39,7 @@ Describe what you need. Claude finds the closest designs, shows you the live dem
 - **Cinematic Backgrounds.** Seamless video loops for hero sections, ready to drop in.
 - **UI Library.** Animated components with source code, plus AI generation and refinement.
 - **Styles.** Design systems as DESIGN.md, Tailwind theme, CSS variables or tokens.
-- **Design Studio.** A private design workspace with its own MCP server.
+- **Design.** A private design workspace with its own MCP server.
 
 ## Installation
 
@@ -81,7 +81,7 @@ Ask in plain language. The right skill takes over:
 | `/animatedwebs:gradient <style>` | Adds a live animated WebGL gradient from Gradient Studio behind the hero |
 | `/animatedwebs:component <idea>` | Adds an animated UI component from the library, or generates one |
 | `/animatedwebs:style <mood>` | Applies a design system as tokens, theme and variables |
-| `/animatedwebs:design` | Connects your AnimatedWebs Design Studio workspace |
+| `/animatedwebs:design` | Connects your Design workspace |
 | `/animatedwebs:save [item]` | Saves a template, component or background to your favourites, or lists what you saved |
 | `/animatedwebs:request [brief]` | Asks the AnimatedWebs team for a template the library does not have, or checks your earlier requests |
 
@@ -95,7 +95,7 @@ Ask in plain language. The right skill takes over:
 | `animatedwebs-gradients` | add a live WebGL gradient background from Gradient Studio |
 | `animatedwebs-components` | add animated UI components |
 | `animatedwebs-style` | apply a visual style or design system |
-| `animatedwebs-design` | work in Design Studio |
+| `animatedwebs-design` | work in Design |
 
 ## MCP tools
 
@@ -138,7 +138,7 @@ Earlier versions listed `search`, `get_template_prompt`, `get_component_source`,
 | Free templates and prompts | Unlimited | Unlimited |
 | Pro templates, backgrounds and component source | | Unlimited |
 | AI component generations | 5 a day | 100 a day |
-| Design Studio AI requests | 40 a day | 600 a day |
+| Design AI requests | 25 a day | 250 a day |
 | Commercial licence for client work | | Included |
 
 Pro is $19 a month or $149 a year. One-time Prompt Packs and Lifetime access are also available. See [animatedwebs.com/pricing](https://animatedwebs.com/pricing).
