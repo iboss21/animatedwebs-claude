@@ -2,6 +2,17 @@
 
 All notable changes to the AnimatedWebs plugin for Claude Code.
 
+## 1.6.0 · 2026-12-01
+
+### Added
+- `animatedwebs-motion-check` skill and `/animatedwebs:check` command: screenshots a page at 0, 25, 50, 75 and 100% scroll on a desktop and a phone and reports script errors, sideways scroll, failed requests, fonts that fell back, hotlinked media, missing reduced-motion handling and pinned stages that stop moving. Claude fixes what it finds and checks again.
+- `animatedwebs-handoff` skill and `/animatedwebs:handoff` command: one complete prompt that builds an AnimatedWebs template with the user's brand in Lovable, Bolt, v0, Cursor or Windsurf.
+- `house-style.md` in the site skill: palette, type, stack and motion defaults measured from the 1,797 templates in the catalog.
+
+### Changed
+- The site skill names the page's motion moment first, gets the template running unchanged before adapting it, and verifies with the scroll-checkpoint check.
+- The library now has more than 1,800 templates.
+
 ## 1.5.1 · 2026-11-25
 
 ### Changed

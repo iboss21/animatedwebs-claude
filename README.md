@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://animatedwebs.com/mcp"><img src="assets/badges/claude-code.svg" alt="Claude Code plugin" height="28"></a>
   <a href="https://animatedwebs.com/mcp"><img src="assets/badges/mcp.svg" alt="MCP: 15 tools" height="28"></a>
-  <a href="https://animatedwebs.com/templates"><img src="assets/badges/templates.svg" alt="1,700+ templates" height="28"></a>
-  <a href=".claude-plugin/marketplace.json"><img src="assets/badges/version.svg" alt="Version 1.5.1" height="28"></a>
+  <a href="https://animatedwebs.com/templates"><img src="assets/badges/templates.svg" alt="1,800+ templates" height="28"></a>
+  <a href=".claude-plugin/marketplace.json"><img src="assets/badges/version.svg" alt="Version 1.6.0" height="28"></a>
   <a href="https://animatedwebs.com"><img src="assets/badges/status.svg" alt="Status: live" height="28"></a>
 </p>
 
@@ -31,7 +31,7 @@
 
 ## Overview
 
-AnimatedWebs is a library of more than 1,700 animated website templates, each with a complete build prompt and hundreds with a playable live demo. This plugin connects Claude Code to that library through the AnimatedWebs MCP server and adds skills and commands that know how to use it.
+AnimatedWebs is a library of more than 1,800 animated website templates, each with a complete build prompt and hundreds with a playable live demo. This plugin connects Claude Code to that library through the AnimatedWebs MCP server and adds skills and commands that know how to use it.
 
 Describe what you need. Claude finds the closest designs, shows you the live demos, and builds the one you choose into your project with its motion, typography and layout intact.
 
@@ -84,6 +84,8 @@ Ask in plain language. The right skill takes over:
 | `/animatedwebs:design` | Connects your Design workspace |
 | `/animatedwebs:save [item]` | Saves a template, component or background to your favourites, or lists what you saved |
 | `/animatedwebs:request [brief]` | Asks the AnimatedWebs team for a template the library does not have, or checks your earlier requests |
+| `/animatedwebs:check [url]` | Screenshots the page at five scroll checkpoints on desktop and phone, reports what is wrong and fixes it |
+| `/animatedwebs:handoff [builder]` | Writes one complete prompt that builds a template with your brand in Lovable, Bolt, v0, Cursor or Windsurf |
 
 ## Skills
 
@@ -96,6 +98,8 @@ Ask in plain language. The right skill takes over:
 | `animatedwebs-components` | add animated UI components |
 | `animatedwebs-style` | apply a visual style or design system |
 | `animatedwebs-design` | work in Design |
+| `animatedwebs-motion-check` | check a page at scroll checkpoints on desktop and phone, then fix what it finds |
+| `animatedwebs-handoff` | write a complete prompt for Lovable, Bolt, v0, Cursor or Windsurf |
 
 ## MCP tools
 
@@ -129,7 +133,7 @@ Earlier versions listed `search`, `get_template_prompt`, `get_component_source`,
   </tr>
 </table>
 
-<p align="center"><a href="https://animatedwebs.com/templates"><b>Browse all 1,700+ templates →</b></a></p>
+<p align="center"><a href="https://animatedwebs.com/templates"><b>Browse all 1,800+ templates →</b></a></p>
 
 ## Plans
 
