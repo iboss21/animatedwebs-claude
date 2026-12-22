@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Claude Code plugin</b> · MCP with 15 tools · 1,800+ templates · Version 1.6.1 · Status: live
+  <b>Claude Code plugin</b> · MCP with 15 tools · 1,800+ templates · Version 1.6.2 · Status: live
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ Describe what you need. Claude finds the closest designs, shows you the live dem
 - **Cinematic Backgrounds.** Seamless video loops for hero sections, ready to drop in.
 - **UI Library.** Animated components with source code, plus AI generation and refinement.
 - **Styles.** Design systems as DESIGN.md, Tailwind theme, CSS variables or tokens.
-- **Design.** A private design workspace with its own MCP server.
+- **Design.** A private design workspace with built-in AI.
 
 ## Installation
 
@@ -77,7 +77,7 @@ Ask in plain language. The right skill takes over:
 | `/animatedwebs:gradient <style>` | Adds a live animated WebGL gradient from Gradient Studio behind the hero |
 | `/animatedwebs:component <idea>` | Adds an animated UI component from the library, or generates one |
 | `/animatedwebs:style <mood>` | Applies a design system as tokens, theme and variables |
-| `/animatedwebs:design` | Connects your Design workspace |
+| `/animatedwebs:design` | Shows your Design workspace link and AI allowance |
 | `/animatedwebs:save [item]` | Saves a template, component or background to your favourites, or lists what you saved |
 | `/animatedwebs:request [brief]` | Asks the AnimatedWebs team for a template the library does not have, or checks your earlier requests |
 | `/animatedwebs:check [url]` | Screenshots the page at five scroll checkpoints on desktop and phone, reports what is wrong and fixes it |
