@@ -3,11 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://animatedwebs.com/mcp"><img src="assets/badges/claude-code.svg" alt="Claude Code plugin" height="28"></a>
-  <a href="https://animatedwebs.com/mcp"><img src="assets/badges/mcp.svg" alt="MCP: 15 tools" height="28"></a>
-  <a href="https://animatedwebs.com/templates"><img src="assets/badges/templates.svg" alt="1,800+ templates" height="28"></a>
-  <a href=".claude-plugin/marketplace.json"><img src="assets/badges/version.svg" alt="Version 1.6.0" height="28"></a>
-  <a href="https://animatedwebs.com"><img src="assets/badges/status.svg" alt="Status: live" height="28"></a>
+  <b>Claude Code plugin</b> · MCP with 15 tools · 1,800+ templates · Version 1.6.1 · Status: live
 </p>
 
 <p align="center">
