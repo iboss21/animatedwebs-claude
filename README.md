@@ -141,7 +141,7 @@ Earlier versions listed `search`, `get_template_prompt`, `get_component_source`,
 | Design AI requests | 25 a day | 250 a day |
 | Commercial licence for client work | | Included |
 
-Pro is $19 a month or $149 a year. One-time Prompt Packs and Lifetime access are also available. See [animatedwebs.com/pricing](https://animatedwebs.com/pricing).
+Pro is $19 a month or $149 a year. A one-time Prompt Pack is also available. See [animatedwebs.com/pricing](https://animatedwebs.com/pricing).
 
 ## Security and privacy
 
