@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Claude Code plugin</b> · MCP with 15 tools · 1,800+ templates · Version 1.6.2 · Status: live
+  <b>Claude Code plugin</b> · MCP with 16 tools · 1,900+ templates · Version 1.7.0 · Status: live
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ## Overview
 
-AnimatedWebs is a library of more than 1,800 animated website templates, each with a complete build prompt and hundreds with a playable live demo. This plugin connects Claude Code to that library through the AnimatedWebs MCP server and adds skills and commands that know how to use it.
+AnimatedWebs is a library of more than 1,900 animated website templates, each with a complete build prompt and hundreds with a playable live demo. This plugin connects Claude Code to that library through the AnimatedWebs MCP server and adds skills and commands that know how to use it.
 
 Describe what you need. Claude finds the closest designs, shows you the live demos, and builds the one you choose into your project with its motion, typography and layout intact.
 
@@ -46,7 +46,7 @@ In Claude Code, add the marketplace and install the plugin:
 /plugin install animatedwebs@animatedwebs
 ```
 
-The first time a tool runs, Claude Code opens your browser so you can sign in to AnimatedWebs. A free account is enough to get started.
+Searching, template details and live demos work right away, without an account. When you want a build prompt, component source or your saved items, sign in to AnimatedWebs in your browser. A free account is enough to start.
 
 **Using another MCP client?** Connect the server directly:
 
@@ -99,7 +99,7 @@ Ask in plain language. The right skill takes over:
 
 ## MCP tools
 
-The server at `https://mcp.animatedwebs.com` exposes 15 tools. Every tool carries MCP annotations (read-only, destructive, open-world) and an icon.
+The server at `https://mcp.animatedwebs.com` exposes 16 tools. Every tool carries MCP annotations (read-only, destructive, open-world) and an icon.
 
 | Area | Tools |
 |---|---|
@@ -108,7 +108,7 @@ The server at `https://mcp.animatedwebs.com` exposes 15 tools. Every tool carrie
 | UI Library | `get_component` (details; `include_source` adds the code) · `generate_component` · `refine_component` |
 | Cinematic Backgrounds | `get_background` |
 | Styles | `get_style_reference` |
-| Account and community | `get_account` (plan, usage, your items, the Design workspace) · `get_pricing` · `get_creator` · `save_item` |
+| Account and community | `get_account` (plan, usage, your items, the Design workspace) · `get_pricing` · `get_creator` · `save_item` · `send_feedback` |
 
 The server also offers five MCP prompts: `build_animated_site`, `upgrade_hero`, `add_ui_component`, `generate_ui` and `design_with_animatedwebs`.
 
@@ -117,6 +117,11 @@ Earlier versions listed `search`, `get_template_prompt`, `get_component_source`,
 ## Featured templates
 
 <table>
+  <tr>
+    <td width="33%"><a href="https://animatedwebs.com/templates/saffronmere-palace-hotel"><img src="assets/templates/saffronmere-palace-hotel.jpg" alt="Saffronmere palace hotel scroll film"></a><br><b>Saffronmere</b><br><sub>Scroll film · Hotel</sub></td>
+    <td width="33%"><a href="https://animatedwebs.com/templates/aldermere-private-office-miami"><img src="assets/templates/aldermere-private-office-miami.jpg" alt="Aldermere private real estate office"></a><br><b>Aldermere</b><br><sub>Real footage, sideways scroll · Real estate</sub></td>
+    <td width="33%"><a href="https://animatedwebs.com/templates/tellerhall-chophouse-dallas"><img src="assets/templates/tellerhall-chophouse-dallas.jpg" alt="Tellerhall Chophouse with a seat picker"></a><br><b>Tellerhall</b><br><sub>Video, table picker · Restaurant</sub></td>
+  </tr>
   <tr>
     <td width="33%"><a href="https://animatedwebs.com/templates/noesis-research-brain"><img src="assets/templates/noesis-research-brain.jpg" alt="Noesis AI Research Brain"></a><br><b>Noesis</b><br><sub>WebGL constellation brain · AI / SaaS</sub></td>
     <td width="33%"><a href="https://animatedwebs.com/templates/orchid-ai-studio"><img src="assets/templates/orchid-ai-studio.jpg" alt="Orchid AI Creative Studio"></a><br><b>Orchid</b><br><sub>Cinematic video hero · AI studio</sub></td>
@@ -129,7 +134,7 @@ Earlier versions listed `search`, `get_template_prompt`, `get_component_source`,
   </tr>
 </table>
 
-<p align="center"><a href="https://animatedwebs.com/templates"><b>Browse all 1,800+ templates →</b></a></p>
+<p align="center"><a href="https://animatedwebs.com/templates"><b>Browse all 1,900+ templates →</b></a></p>
 
 ## Plans
 

@@ -2,6 +2,27 @@
 
 All notable changes to the AnimatedWebs plugin for Claude Code.
 
+## 1.7.0 · 2026-12-28
+
+### Added
+- Search without sign-in: template search, details, live demo links, creators, styles and pricing answer before you have an account. Build prompts, component source and saved items still use your account.
+- `send_feedback` reports a docs error, a bug or an idea to the AnimatedWebs team after you approve the text. The server now lists 16 tools.
+
+### Changed
+- Search shows the strongest match first: real film, video and photography with a live demo come before code-only pages and templates without a demo. How well a template matches your words still decides first.
+- The site skill prefers real film and photography for hotels, restaurants, property, products and other businesses people want to see.
+- The library now has more than 1,900 templates. Three newer film sites lead the README gallery.
+
+## 1.6.2 · 2026-12-22
+
+### Changed
+- The Design skill shows your workspace link only. It never runs a command returned by a server and never adds a server you did not install.
+
+## 1.6.1 · 2026-12-22
+
+### Changed
+- The plugin is text only: the motion-check script moved into its skill file, and the icon is a PNG.
+
 ## 1.6.0 · 2026-12-01
 
 ### Added
