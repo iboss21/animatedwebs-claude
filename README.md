@@ -140,8 +140,10 @@ Earlier versions listed `search`, `get_template_prompt`, `get_component_source`,
 
 | | Free | Pro |
 |---|---|---|
-| Free templates and prompts | Unlimited | Unlimited |
-| Pro templates, backgrounds and component source | | Unlimited |
+| Free templates on animatedwebs.com | Unlimited | Unlimited |
+| Full build prompts through your AI app | 3 free ones a day | Every template |
+| Pro templates, backgrounds and component source | | Included |
+| Download with the demo's source files (.zip) | Free templates | Every template with a demo |
 | AI component generations | 5 a day | 100 a day |
 | Design AI requests | 25 a day | 250 a day |
 | Commercial licence for client work | | Included |
